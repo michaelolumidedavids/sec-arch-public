@@ -1,2 +1,2 @@
-44398177bbc4fe907f7042b8bf4f3e5c935ff57022ed3edf234cf3edaa460494  SecArch-Setup-0.1.0-x64.exe
-33e80bfd0958d80dade9c9bd1de1e72c790284a0cd393d7034dfb37692f65593  SecArch-0.1.0-universal.pkg
+da03add6e1a6f5456af075886cb0ef48692b1b14e14bb691b40b52c585014220  SecArch-Setup-0.1.0-x64.exe
+a3871a95e10c9a0ffb3b5a343dc7e677f8b663386b54c6a9f12aec705eaa7bb6  SecArch-0.1.0-universal.pkg
